@@ -1,6 +1,6 @@
 #!/bin/bash
 
-nombre=Alex
+nombre=miki
 mostrar() {
     local nombre=Pedro
     echo "Dentro: $nombre"
